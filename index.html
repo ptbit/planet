@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Planet Sample</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="hero" id="hero">
+      <!-- Background -->
+      <img
+        class="hero__space parallax-layer"
+        src="./img/Space.png"
+        alt=""
+        data-depth="4"
+        data-scale="1.04"
+      />
+
+      <div class="hero__overlay"></div>
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar__logo">
+          <div class="logo-icon">◇</div>
+          <span>AtlasHist</span>
+        </div>
+
+        <nav class="sidebar__nav">
+          <a class="sidebar__link sidebar__link--active" href="#">Головна</a>
+          <a class="sidebar__link" href="#">Замовлення</a>
+          <a class="sidebar__link" href="#">Клієнти</a>
+          <a class="sidebar__link" href="#">Техніка</a>
+          <a class="sidebar__link" href="#">Календар</a>
+          <a class="sidebar__link" href="#">Роботи</a>
+          <a class="sidebar__link" href="#">Запчастини</a>
+          <a class="sidebar__link" href="#">Звіти</a>
+        </nav>
+      </aside>
+
+      <!-- Top controls -->
+      <header class="topbar">
+        <button class="topbar__btn">Пошук сервісів</button>
+        <button class="topbar__btn">UA / EN</button>
+        <button class="topbar__btn">Темна тема</button>
+        <button class="topbar__btn topbar__btn--primary">Увійти</button>
+      </header>
+
+      <!-- Content -->
+      <section class="hero__content">
+        <div class="brand">
+          <div class="brand__icon">◇</div>
+          <span>AtlasHist</span>
+        </div>
+
+        <h1 class="hero__title">
+          Ваш цифровий
+          <span>паспорт</span>
+          техніки
+        </h1>
+
+        <p class="hero__text">
+          Єдина система для зберігання історії авто та мотоциклів: сервіс, ремонти, фото, документи
+          та зміна власників.
+        </p>
+
+        <div class="hero__actions">
+          <a class="button button--primary" href="#">Увійти в систему →</a>
+          <a class="button button--secondary" href="#">Зареєструватися</a>
+        </div>
+      </section>
+
+      <!-- Planet scene -->
+      <section class="planet" aria-hidden="true">
+        <div class="planet__motion">
+          <img
+            class="planet__layer planet__earth parallax-layer"
+            src="./img/Earth3.png"
+            alt=""
+            data-depth="-18"
+            data-scale="1.08"
+          />
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
