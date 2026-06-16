@@ -24,7 +24,7 @@ body {
 
 .hero__space {
   position: absolute;
-  inset: -3%;
+  inset: -30%;
   width: 106%;
   height: 106%;
   object-fit: cover;
